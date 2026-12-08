@@ -1,5 +1,5 @@
 # projeto-equipe
-Projeto criado para praticar o fluxo colaborativo no GitHuub.
+Projeto criado para praticar o fluxo colaborativo no GitHub.
 
 ## Como usar
 
